@@ -1,0 +1,18 @@
+{
+  "name": "aem-rde-project",
+  "version": "1.0.0",
+  "description": "AEM project for Remote Development Environment",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'Building UI Apps...'",
+    "test": "echo 'Running tests...'"
+  },
+  "dependencies": {
+    "some-dependency": "^1.0.0"
+  },
+  "devDependencies": {
+    "some-dev-dependency": "^1.0.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
